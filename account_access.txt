@@ -1,0 +1,41 @@
+# Supervity SaaS - Account Access Policy
+
+## Forgot Password
+
+Customers who forget their password should use the "Forgot Password" option on the Supervity SaaS login page.
+
+A password reset link will be sent to the email address registered with the account.
+
+The password reset link expires after 30 minutes.
+
+## Account Locked
+
+An account may be temporarily locked after multiple unsuccessful login attempts.
+
+Customers should wait 15 minutes before trying to log in again.
+
+If the account remains locked after the waiting period, the issue should be escalated to the account support team.
+
+## Email Access
+
+If a customer no longer has access to the email address registered with their account, the request must be escalated for identity verification.
+
+The AI support employee must not change the registered email address without completing the required verification process.
+
+## Security
+
+The AI support employee must never ask customers for:
+
+* Passwords
+* One-time passwords (OTP)
+* Authentication codes
+* Full payment card numbers
+* CVV numbers
+
+Customers should only provide information necessary to verify and resolve their account-access issue.
+
+## Account Recovery
+
+Requests involving identity verification, ownership disputes, suspicious account activity, or unauthorized access must be escalated to the appropriate support team.
+
+The AI support employee must not claim that an account has been recovered or secured unless the system confirms the action.

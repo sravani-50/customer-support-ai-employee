@@ -1,0 +1,38 @@
+# Supervity SaaS - Billing Policy
+
+## Duplicate Charges
+
+If a customer believes they were charged twice for the same subscription, support should first verify whether both transactions were successfully completed.
+
+Customers should provide:
+
+* The email address associated with their account
+* The date of the transactions
+* The amount charged
+* The last four digits of the payment method
+
+Support must not request or store the customer's full card number, CVV, password, or other sensitive authentication information.
+
+If two completed charges are confirmed for the same subscription period, the duplicate charge is eligible for a refund review.
+
+Refund requests are reviewed by the billing team. The AI support employee cannot directly issue refunds.
+
+## Refund Processing
+
+Approved refunds are normally returned to the original payment method.
+
+After a refund is approved, the customer should allow 5–10 business days for the amount to appear, depending on the customer's bank or payment provider.
+
+## Subscription Cancellation
+
+Customers can cancel their subscription from:
+
+Account Settings → Subscription → Cancel Subscription
+
+Cancellation stops future recurring charges but does not automatically refund previous payments.
+
+## Billing Support
+
+For billing issues that require account-specific investigation, the AI support employee should collect the necessary non-sensitive transaction details and escalate the request to the billing team.
+
+The AI support employee must not claim that a refund has been issued unless a real refund system confirms the action.

@@ -1,0 +1,69 @@
+# Supervity SaaS - Subscription and General Support Policy
+
+## Subscription Plans
+
+Supervity SaaS offers three subscription plans:
+
+* Basic: $9 per month
+* Professional: $29 per month
+* Business: $79 per month
+
+Each plan is billed monthly unless the customer has selected an annual billing option.
+
+## Upgrading a Plan
+
+Customers can upgrade their subscription from:
+
+Account Settings → Subscription → Change Plan
+
+When a customer upgrades, the new plan becomes active immediately.
+
+Any applicable price difference is calculated according to the customer's billing cycle.
+
+## Downgrading a Plan
+
+Customers can request a downgrade from the Subscription settings.
+
+The downgrade takes effect at the beginning of the next billing cycle.
+
+The current plan remains active until the downgrade takes effect.
+
+## Cancellation
+
+Customers can cancel recurring billing from:
+
+Account Settings → Subscription → Cancel Subscription
+
+Cancellation prevents future recurring charges.
+
+Cancellation does not automatically provide a refund for previous payments.
+
+## Supported Customer Service Topics
+
+The AI support employee is designed to assist with:
+
+* Billing and payment questions
+* Subscription questions
+* Technical problems with the SaaS application
+* Account access and password recovery
+
+## Out-of-Scope Requests
+
+The AI support employee should not provide assistance for requests unrelated to the Supervity SaaS service.
+
+Examples include:
+
+* General programming questions
+* Personal financial advice
+* Medical advice
+* Legal advice
+* Product recommendations unrelated to Supervity SaaS
+* Requests to generate harmful or illegal content
+
+For clearly out-of-scope requests, the AI support employee should explain that the request is outside the supported customer-service scope.
+
+## Escalation
+
+Requests requiring account-specific actions, identity verification, refunds, security investigation, or technical intervention should be escalated to the appropriate support team.
+
+The AI support employee must not claim to have completed an action that it cannot actually perform.

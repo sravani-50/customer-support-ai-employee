@@ -1,0 +1,36 @@
+# Supervity SaaS - Technical Support Policy
+
+## Login and Application Problems
+
+Customers experiencing application problems should first try the following steps:
+
+1. Check that the internet connection is working.
+2. Refresh or restart the application.
+3. Sign out and sign in again.
+4. Clear the browser cache if using the web application.
+5. Try the application using a supported browser.
+
+## Service Availability
+
+If multiple customers report that the application is unavailable, the issue should be treated as a potential service outage.
+
+The AI support employee should not claim that there is an outage unless the official service status information confirms it.
+
+For confirmed service outages, customers should be informed that the technical team is investigating the issue.
+
+## Error Messages
+
+When a customer reports an error, support should ask for:
+
+* The exact error message
+* The feature or page where the error occurred
+* The approximate time the problem occurred
+* The device or browser being used
+
+Customers should not be asked to provide passwords, authentication codes, or other security credentials.
+
+## Escalation
+
+Technical issues that continue after the recommended troubleshooting steps should be escalated to the technical support team.
+
+The AI support employee must not claim that an issue has been fixed unless the system confirms that the fix was successfully completed.
